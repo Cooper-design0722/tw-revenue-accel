@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-12-02",
   "quarter_distribution": {
-    "115Q3": 1083,
-    "115QNone": 891
+    "115Q3": 1095,
+    "115QNone": 893
   },
   "ok_variants": {
     "twse": [
@@ -7484,8 +7484,92 @@
       "market": "上市",
       "source": "t187ap06_L_bd"
     },
+    "2880": {
+      "eps_ytd": 1.88,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2881": {
+      "eps_ytd": 8.8,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2882": {
+      "eps_ytd": 6.94,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2883": {
+      "eps_ytd": 2.26,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2884": {
+      "eps_ytd": 1.99,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2885": {
+      "eps_ytd": 3.96,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
     "2886": {
       "eps_ytd": 2.21,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2887": {
+      "eps_ytd": 2.47,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2889": {
+      "eps_ytd": 1.01,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2890": {
+      "eps_ytd": 2.49,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2891": {
+      "eps_ytd": 3.18,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "2892": {
+      "eps_ytd": 1.82,
+      "year": "115",
+      "quarter": "3",
+      "market": "上市",
+      "source": "t187ap06_L_fh"
+    },
+    "5880": {
+      "eps_ytd": 1.22,
       "year": "115",
       "quarter": "3",
       "market": "上市",
@@ -12988,6 +13072,20 @@
     },
     "7856": {
       "eps_ytd": 10.85,
+      "year": "115",
+      "quarter": null,
+      "market": "上櫃",
+      "source": "mopsfin_t187ap06_O_ci"
+    },
+    "7869": {
+      "eps_ytd": 10.97,
+      "year": "115",
+      "quarter": null,
+      "market": "上櫃",
+      "source": "mopsfin_t187ap06_O_ci"
+    },
+    "7889": {
+      "eps_ytd": 3.35,
       "year": "115",
       "quarter": null,
       "market": "上櫃",
