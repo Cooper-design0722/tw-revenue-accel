@@ -1,181 +1,201 @@
 {
-  "trade_date": "2026-12-15",
+  "trade_date": "2026-12-16",
   "updated_at": "2026-12-16",
-  "history_days": 50,
+  "history_days": 51,
   "window_short": 5,
   "window_long": 20,
   "ready": true,
-  "market_total_today": 541062776382.0,
+  "market_total_today": 707049024533.0,
   "industries": [
     {
-      "industry": "通信網路業",
-      "today_value": 24051289797.0,
-      "today_share": 4.45,
-      "share_5d": 6.25,
-      "share_20d": 5.12,
-      "share_delta": 1.13,
-      "vol_ratio": 0.87,
-      "value_20d": 860548684861.0
-    },
-    {
       "industry": "數位雲端",
-      "today_value": 12708920374.0,
-      "today_share": 2.35,
-      "share_5d": 1.6,
-      "share_20d": 0.73,
-      "share_delta": 0.87,
-      "vol_ratio": 1.58,
-      "value_20d": 122001396582.0
+      "today_value": 20784319581.0,
+      "today_share": 2.94,
+      "share_5d": 2.04,
+      "share_20d": 0.84,
+      "share_delta": 1.2,
+      "vol_ratio": 1.79,
+      "value_20d": 138749308643.0
     },
     {
       "industry": "資訊服務業",
-      "today_value": 12108976133.0,
-      "today_share": 2.24,
-      "share_5d": 2.0,
-      "share_20d": 1.31,
-      "share_delta": 0.7,
-      "vol_ratio": 1.1,
-      "value_20d": 219405008819.0
+      "today_value": 21220251560.0,
+      "today_share": 3.0,
+      "share_5d": 2.15,
+      "share_20d": 1.39,
+      "share_delta": 0.77,
+      "vol_ratio": 1.14,
+      "value_20d": 229997176952.0
     },
     {
-      "industry": "生技醫療業",
-      "today_value": 5846571280.0,
-      "today_share": 1.08,
-      "share_5d": 1.32,
-      "share_20d": 0.91,
-      "share_delta": 0.42,
-      "vol_ratio": 1.04,
-      "value_20d": 152048147951.0
-    },
-    {
-      "industry": "電腦及週邊設備業",
-      "today_value": 32701136814.0,
-      "today_share": 6.04,
-      "share_5d": 6.27,
-      "share_20d": 5.88,
-      "share_delta": 0.39,
-      "vol_ratio": 0.76,
-      "value_20d": 988020953785.0
+      "industry": "通信網路業",
+      "today_value": 48486249497.0,
+      "today_share": 6.86,
+      "share_5d": 5.84,
+      "share_20d": 5.26,
+      "share_delta": 0.59,
+      "vol_ratio": 0.82,
+      "value_20d": 871621871959.0
     },
     {
       "industry": "玻璃陶瓷",
       "today_value": 10741445016.0,
-      "today_share": 1.99,
-      "share_5d": 1.86,
-      "share_20d": 1.48,
-      "share_delta": 0.38,
-      "vol_ratio": 0.9,
-      "value_20d": 247742106874.0
-    },
-    {
-      "industry": "塑膠工業",
-      "today_value": 17835572122.0,
-      "today_share": 3.3,
-      "share_5d": 3.11,
-      "share_20d": 2.77,
-      "share_delta": 0.34,
-      "vol_ratio": 0.8,
-      "value_20d": 465224217134.0
+      "today_share": 1.52,
+      "share_5d": 1.98,
+      "share_20d": 1.45,
+      "share_delta": 0.53,
+      "vol_ratio": 1.0,
+      "value_20d": 240331360409.0
     },
     {
       "industry": "電機機械",
-      "today_value": 14052993564.0,
-      "today_share": 2.6,
-      "share_5d": 2.2,
-      "share_20d": 1.89,
-      "share_delta": 0.31,
-      "vol_ratio": 0.83,
-      "value_20d": 317340960772.0
+      "today_value": 14954562120.0,
+      "today_share": 2.12,
+      "share_5d": 2.33,
+      "share_20d": 1.91,
+      "share_delta": 0.42,
+      "vol_ratio": 0.9,
+      "value_20d": 316027551546.0
+    },
+    {
+      "industry": "生技醫療業",
+      "today_value": 7360243197.0,
+      "today_share": 1.04,
+      "share_5d": 1.3,
+      "share_20d": 0.9,
+      "share_delta": 0.4,
+      "vol_ratio": 1.06,
+      "value_20d": 149348079784.0
     },
     {
       "industry": "其他電子業",
-      "today_value": 22256984491.0,
-      "today_share": 4.11,
-      "share_5d": 4.3,
-      "share_20d": 4.21,
-      "share_delta": 0.09,
-      "vol_ratio": 0.73,
-      "value_20d": 706684238511.0
+      "today_value": 30719861007.0,
+      "today_share": 4.34,
+      "share_5d": 4.43,
+      "share_20d": 4.16,
+      "share_delta": 0.27,
+      "vol_ratio": 0.78,
+      "value_20d": 689478694328.0
+    },
+    {
+      "industry": "電腦及週邊設備業",
+      "today_value": 37524270136.0,
+      "today_share": 5.31,
+      "share_5d": 6.06,
+      "share_20d": 5.81,
+      "share_delta": 0.25,
+      "vol_ratio": 0.77,
+      "value_20d": 963147194494.0
+    },
+    {
+      "industry": "塑膠工業",
+      "today_value": 17856118325.0,
+      "today_share": 2.53,
+      "share_5d": 2.95,
+      "share_20d": 2.74,
+      "share_delta": 0.21,
+      "vol_ratio": 0.79,
+      "value_20d": 455051457977.0
+    },
+    {
+      "industry": "航運業",
+      "today_value": 10297989831.0,
+      "today_share": 1.46,
+      "share_5d": 1.52,
+      "share_20d": 1.39,
+      "share_delta": 0.13,
+      "vol_ratio": 0.8,
+      "value_20d": 231060179358.0
     },
     {
       "industry": "文化創意業",
-      "today_value": 0,
-      "today_share": 0.0,
-      "share_5d": 0.24,
+      "today_value": 2287502458.0,
+      "today_share": 0.32,
+      "share_5d": 0.25,
       "share_20d": 0.19,
-      "share_delta": 0.05,
-      "vol_ratio": 0.9,
-      "value_20d": 31615364330.0
-    },
-    {
-      "industry": "建材營造",
-      "today_value": 985430236.0,
-      "today_share": 0.18,
-      "share_5d": 0.19,
-      "share_20d": 0.16,
-      "share_delta": 0.03,
-      "vol_ratio": 0.85,
-      "value_20d": 26368331657.0
+      "share_delta": 0.06,
+      "vol_ratio": 0.95,
+      "value_20d": 31810145801.0
     },
     {
       "industry": "油電燃氣業",
-      "today_value": 1570930918.0,
-      "today_share": 0.29,
-      "share_5d": 0.25,
-      "share_20d": 0.22,
-      "share_delta": 0.03,
-      "vol_ratio": 0.8,
-      "value_20d": 37122137551.0
+      "today_value": 1573738914.0,
+      "today_share": 0.22,
+      "share_5d": 0.27,
+      "share_20d": 0.23,
+      "share_delta": 0.04,
+      "vol_ratio": 0.86,
+      "value_20d": 37550432594.0
     },
     {
-      "industry": "紡織纖維",
-      "today_value": 1443034916.0,
-      "today_share": 0.27,
-      "share_5d": 0.27,
-      "share_20d": 0.25,
-      "share_delta": 0.02,
-      "vol_ratio": 0.76,
-      "value_20d": 42131056381.0
+      "industry": "建材營造",
+      "today_value": 1051187488.0,
+      "today_share": 0.15,
+      "share_5d": 0.18,
+      "share_20d": 0.16,
+      "share_delta": 0.03,
+      "vol_ratio": 0.88,
+      "value_20d": 25722032983.0
     },
     {
       "industry": "水泥工業",
       "today_value": 828323433.0,
-      "today_share": 0.15,
+      "today_share": 0.12,
       "share_5d": 0.12,
       "share_20d": 0.11,
+      "share_delta": 0.02,
+      "vol_ratio": 0.84,
+      "value_20d": 18121707193.0
+    },
+    {
+      "industry": "居家生活",
+      "today_value": 474970525.0,
+      "today_share": 0.07,
+      "share_5d": 0.05,
+      "share_20d": 0.05,
       "share_delta": 0.01,
-      "vol_ratio": 0.76,
-      "value_20d": 18325454133.0
+      "vol_ratio": 0.81,
+      "value_20d": 8238315782.0
     },
     {
       "industry": "汽車工業",
       "today_value": 919299475.0,
-      "today_share": 0.17,
+      "today_share": 0.13,
       "share_5d": 0.15,
-      "share_20d": 0.15,
+      "share_20d": 0.14,
       "share_delta": 0.01,
-      "vol_ratio": 0.75,
-      "value_20d": 24387054656.0
+      "vol_ratio": 0.78,
+      "value_20d": 23976000808.0
     },
     {
       "industry": "綠能環保",
-      "today_value": 877514159.0,
-      "today_share": 0.16,
+      "today_value": 998397108.0,
+      "today_share": 0.14,
       "share_5d": 0.18,
-      "share_20d": 0.17,
+      "share_20d": 0.16,
       "share_delta": 0.01,
-      "vol_ratio": 0.75,
-      "value_20d": 28278633157.0
+      "vol_ratio": 0.8,
+      "value_20d": 26762006405.0
     },
     {
-      "industry": "航運業",
-      "today_value": 10275538401.0,
-      "today_share": 1.9,
-      "share_5d": 1.38,
-      "share_20d": 1.37,
+      "industry": "運動休閒",
+      "today_value": 716091624.0,
+      "today_share": 0.1,
+      "share_5d": 0.11,
+      "share_20d": 0.11,
       "share_delta": 0.01,
-      "vol_ratio": 0.72,
-      "value_20d": 230026785192.0
+      "vol_ratio": 0.78,
+      "value_20d": 18037388465.0
+    },
+    {
+      "industry": "其他",
+      "today_value": 8584788882.0,
+      "today_share": 1.21,
+      "share_5d": 0.83,
+      "share_20d": 0.83,
+      "share_delta": 0.0,
+      "vol_ratio": 0.74,
+      "value_20d": 137103217322.0
     },
     {
       "industry": "存託憑證",
@@ -184,38 +204,38 @@
       "share_5d": 0.01,
       "share_20d": 0.01,
       "share_delta": -0.0,
-      "vol_ratio": 0.52,
-      "value_20d": 1648790343.0
+      "vol_ratio": 0.61,
+      "value_20d": 1556225220.0
     },
     {
-      "industry": "居家生活",
-      "today_value": 200916184.0,
-      "today_share": 0.04,
-      "share_5d": 0.05,
-      "share_20d": 0.05,
-      "share_delta": -0.0,
-      "vol_ratio": 0.69,
-      "value_20d": 8317554230.0
+      "industry": "紡織纖維",
+      "today_value": 1447937571.0,
+      "today_share": 0.2,
+      "share_5d": 0.25,
+      "share_20d": 0.25,
+      "share_delta": 0.0,
+      "vol_ratio": 0.74,
+      "value_20d": 41469977604.0
     },
     {
       "industry": "觀光餐旅",
-      "today_value": 139006359.0,
-      "today_share": 0.03,
+      "today_value": 169891472.0,
+      "today_share": 0.02,
       "share_5d": 0.03,
       "share_20d": 0.03,
       "share_delta": -0.0,
-      "vol_ratio": 0.64,
-      "value_20d": 4907363345.0
+      "vol_ratio": 0.68,
+      "value_20d": 4775886412.0
     },
     {
       "industry": "農業科技",
-      "today_value": 0,
+      "today_value": 3445925.0,
       "today_share": 0.0,
       "share_5d": 0.0,
       "share_20d": 0.0,
       "share_delta": -0.0,
-      "vol_ratio": 0.42,
-      "value_20d": 74429942.0
+      "vol_ratio": 0.49,
+      "value_20d": 74506543.0
     },
     {
       "industry": "造紙工業",
@@ -224,148 +244,128 @@
       "share_5d": 0.01,
       "share_20d": 0.01,
       "share_delta": -0.0,
-      "vol_ratio": 0.62,
-      "value_20d": 2141237689.0
-    },
-    {
-      "industry": "運動休閒",
-      "today_value": 706888254.0,
-      "today_share": 0.13,
-      "share_5d": 0.11,
-      "share_20d": 0.12,
-      "share_delta": -0.0,
-      "vol_ratio": 0.69,
-      "value_20d": 19435628339.0
+      "vol_ratio": 0.7,
+      "value_20d": 2014427020.0
     },
     {
       "industry": "電子通路業",
-      "today_value": 2567562361.0,
-      "today_share": 0.47,
-      "share_5d": 0.49,
-      "share_20d": 0.49,
-      "share_delta": 0.0,
-      "vol_ratio": 0.72,
-      "value_20d": 81764063545.0
+      "today_value": 2745780397.0,
+      "today_share": 0.39,
+      "share_5d": 0.48,
+      "share_20d": 0.48,
+      "share_delta": -0.0,
+      "vol_ratio": 0.73,
+      "value_20d": 80140814975.0
     },
     {
       "industry": "橡膠工業",
       "today_value": 220088089.0,
-      "today_share": 0.04,
-      "share_5d": 0.03,
+      "today_share": 0.03,
+      "share_5d": 0.04,
       "share_20d": 0.04,
       "share_delta": -0.01,
-      "vol_ratio": 0.57,
-      "value_20d": 7188985116.0
-    },
-    {
-      "industry": "金融業",
-      "today_value": 0,
-      "today_share": 0.0,
-      "share_5d": 0.01,
-      "share_20d": 0.02,
-      "share_delta": -0.01,
-      "vol_ratio": 0.49,
-      "value_20d": 3304754069.0
+      "vol_ratio": 0.64,
+      "value_20d": 6852017194.0
     },
     {
       "industry": "貿易百貨",
       "today_value": 444405898.0,
-      "today_share": 0.08,
-      "share_5d": 0.07,
+      "today_share": 0.06,
+      "share_5d": 0.08,
       "share_20d": 0.09,
-      "share_delta": -0.02,
-      "vol_ratio": 0.57,
-      "value_20d": 15215326172.0
+      "share_delta": -0.01,
+      "vol_ratio": 0.63,
+      "value_20d": 14900655475.0
+    },
+    {
+      "industry": "金融業",
+      "today_value": 163989174.0,
+      "today_share": 0.02,
+      "share_5d": 0.01,
+      "share_20d": 0.02,
+      "share_delta": -0.01,
+      "vol_ratio": 0.54,
+      "value_20d": 3281207683.0
     },
     {
       "industry": "電器電纜",
-      "today_value": 403479228.0,
+      "today_value": 480555629.0,
       "today_share": 0.07,
       "share_5d": 0.08,
-      "share_20d": 0.1,
-      "share_delta": -0.02,
-      "vol_ratio": 0.59,
-      "value_20d": 16022632784.0
+      "share_20d": 0.09,
+      "share_delta": -0.01,
+      "vol_ratio": 0.62,
+      "value_20d": 15475609391.0
     },
     {
       "industry": "食品工業",
-      "today_value": 793326815.0,
-      "today_share": 0.15,
-      "share_5d": 0.16,
+      "today_value": 822417745.0,
+      "today_share": 0.12,
+      "share_5d": 0.15,
       "share_20d": 0.18,
       "share_delta": -0.02,
-      "vol_ratio": 0.63,
-      "value_20d": 30170262060.0
-    },
-    {
-      "industry": "鋼鐵工業",
-      "today_value": 1316122185.0,
-      "today_share": 0.24,
-      "share_5d": 0.27,
-      "share_20d": 0.31,
-      "share_delta": -0.05,
-      "vol_ratio": 0.61,
-      "value_20d": 52394738610.0
+      "vol_ratio": 0.65,
+      "value_20d": 29093679873.0
     },
     {
       "industry": "化學工業",
-      "today_value": 1425381032.0,
-      "today_share": 0.26,
-      "share_5d": 0.23,
+      "today_value": 1685205648.0,
+      "today_share": 0.24,
+      "share_5d": 0.24,
+      "share_20d": 0.29,
+      "share_delta": -0.04,
+      "vol_ratio": 0.63,
+      "value_20d": 47347045506.0
+    },
+    {
+      "industry": "鋼鐵工業",
+      "today_value": 1514091260.0,
+      "today_share": 0.21,
+      "share_5d": 0.26,
       "share_20d": 0.3,
-      "share_delta": -0.07,
-      "vol_ratio": 0.56,
-      "value_20d": 50553926391.0
-    },
-    {
-      "industry": "其他",
-      "today_value": 2200999369.0,
-      "today_share": 0.41,
-      "share_5d": 0.73,
-      "share_20d": 0.81,
-      "share_delta": -0.08,
-      "vol_ratio": 0.64,
-      "value_20d": 136706929318.0
-    },
-    {
-      "industry": "電子零組件業",
-      "today_value": 127301646904.0,
-      "today_share": 23.53,
-      "share_5d": 23.07,
-      "share_20d": 23.43,
-      "share_delta": -0.36,
-      "vol_ratio": 0.7,
-      "value_20d": 3934598815985.0
+      "share_delta": -0.04,
+      "vol_ratio": 0.65,
+      "value_20d": 49679302207.0
     },
     {
       "industry": "光電業",
-      "today_value": 18126306914.0,
-      "today_share": 3.35,
-      "share_5d": 3.29,
-      "share_20d": 3.97,
-      "share_delta": -0.68,
-      "vol_ratio": 0.59,
-      "value_20d": 667330770172.0
+      "today_value": 22504973050.0,
+      "today_share": 3.18,
+      "share_5d": 3.3,
+      "share_20d": 3.85,
+      "share_delta": -0.56,
+      "vol_ratio": 0.63,
+      "value_20d": 639181686519.0
+    },
+    {
+      "industry": "電子零組件業",
+      "today_value": 144356034326.0,
+      "today_share": 20.42,
+      "share_5d": 22.64,
+      "share_20d": 23.46,
+      "share_delta": -0.82,
+      "vol_ratio": 0.71,
+      "value_20d": 3890074826119.0
     },
     {
       "industry": "金融保險業",
       "today_value": 13725679873.0,
-      "today_share": 2.54,
-      "share_5d": 1.94,
-      "share_20d": 3.42,
-      "share_delta": -1.48,
-      "vol_ratio": 0.41,
-      "value_20d": 574119221187.0
+      "today_share": 1.94,
+      "share_5d": 1.76,
+      "share_20d": 3.44,
+      "share_delta": -1.68,
+      "vol_ratio": 0.38,
+      "value_20d": 571259263178.0
     },
     {
       "industry": "半導體業",
-      "today_value": 202156680267.0,
-      "today_share": 37.36,
-      "share_5d": 37.73,
-      "share_20d": 39.72,
-      "share_delta": -1.99,
-      "vol_ratio": 0.68,
-      "value_20d": 6671734062785.0
+      "today_value": 279254592778.0,
+      "today_share": 39.5,
+      "share_5d": 37.9,
+      "share_20d": 39.65,
+      "share_delta": -1.75,
+      "vol_ratio": 0.7,
+      "value_20d": 6575924549928.0
     }
   ]
 }
